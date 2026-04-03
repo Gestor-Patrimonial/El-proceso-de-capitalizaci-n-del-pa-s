@@ -1,1 +1,2 @@
-# El-proceso-de-capitalizaci-n-del-pa-s
+# El-proceso-de-capitalización-del-país
+En la década de los 1920 alcanza su máximo en 1929, luego de haberse duplicado en 1920 las cifras de 1916. A partir de 1930, comienza un proceso de descapitalización que lleva la riqueza individual a un mínimo en 1933 para retomar su ritmo anterior y colocarse hacia el final de esa década casi en la cifra de 1929.Se debe advertir que en el monto del ahorro las cifras correspondientes al Banco de la Nación, quedan constantemente sobre el 50%del total. El censo de 1925 había hallado que la proporción del referido banco en caja de ahorros era del 52,4%.
